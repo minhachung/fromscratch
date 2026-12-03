@@ -40,7 +40,7 @@ $$
 \approx \frac{1}{N}\sum_{i=1}^{N}f(X_i)
 $$
 
-## Bayesian Inference
+**Bayesian Inference**
 
 MCMC is particularly useful in Bayesian statistics because it allows posterior sampling without explicitly calculating the normalizing constant.
 
