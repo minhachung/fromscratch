@@ -15,6 +15,8 @@ P(X_{t+1}\mid X_t,\ldots,X_0)
 =P(X_{t+1}\mid X_t)
 $$
 
+Or in other words, it means that $$P(X_{t+1})$$ is **ONLY** dependent on the immediate previous state.
+
 **Stationary Distribution**
 
 MCMC constructs a Markov chain whose stationary distribution is the target distribution $\pi$.
