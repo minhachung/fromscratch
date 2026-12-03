@@ -4,6 +4,8 @@
 
 Each methods contain mathematics (explanation) document and NumPy from scratch codes (and using a production library of choice). Thought there were not many resources that explain MCMC from scratch in one repository, so I created one. 
 
+### What is Markov Chain Monte Carlo? 
+
 # Fundamental MCMC Methods 
 1. Metropolis
 2. Metropolis-Hastings
